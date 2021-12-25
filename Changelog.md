@@ -7,7 +7,7 @@ suffixes (`-git-$shortCommitHash`).
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## [1.16-1.0.0.0-git-c9d4cc1] 12021-12-25
+## [1.16-1.0.0.0] 12021-12-25
 ### Added
   - The 1.16 version of the mod
 
