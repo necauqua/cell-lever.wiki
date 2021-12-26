@@ -7,6 +7,10 @@ suffixes (`-git-$shortCommitHash`).
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
+## [1.18-3.0.0.0] 12021-12-26
+### Changed
+  - Updated to 1.18 version of the game
+
 ## [1.17-2.0.0.0] 12021-12-26
 ### Changed
   - Updated to 1.17 version of the game
