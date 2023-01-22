@@ -4,6 +4,10 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
+## [[[v1.19-4.0.0.0](https://github.com/necauqua/cell-lever/tree/v1.19-4.0.0.0)]] 12023-01-22
+### Changed
+  - Updated to minecraft 1.19.3
+
 ## [[[v1.18-3.0.0.1](https://github.com/necauqua/cell-lever/tree/v1.18-3.0.0.1)]] 12023-01-22
 ### Fixed
   - Crash on startup on 1.18.2 - basically updating to 1.18.2 from 1.18.1
